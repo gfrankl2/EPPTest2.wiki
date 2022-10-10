@@ -44,5 +44,9 @@ cd Desktop
 Now, we must use the `scp` command to secure copy the .html files from the server to our desktop. To do this we must know the path through the Sphinx server to the location of the .html files. To make this easier on ourselves, go to the location of the .html files and use the `pwd` command. This will print your current working directory and the location of the files. 
 
 ```
-scp <yourusername>@sphinx.ag.utk.edu/pickett_shared/teaching/EPP622_Fall2022/analysis_test2/gfrankl2/fastqc/*html ./
+scp <yourusername>@sphinx.ag.utk.edu/pickett_shared/teaching/EPP622_Fall2022/analysis_test2/yourusername/fastqc/*html ./
 ```
+Once the secure copy has been completed successfully, we can inspect the samples on our desktop.
+
+# Inspecting the FastQC files
+Now that the .fastq files have been saved, we can go to the location we saved them, Desktop, and open the samples. We can now make predictions on the quality of the samples. Inspecting these files now will help when determining parameters later. 

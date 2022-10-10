@@ -13,7 +13,15 @@ ln -s ../../../raw_data/solenopsis_invicta_test2/*.fastq .
 ```
 # 2. Running Skewer
 Since Skewer is locally installed on Sphinx, unlike fastqc,  we do not have to use spack to load the software. 
-Before we run Skewer on our data, we need to think about what we viewed in the html files. For the most part our data seems to be very high quality. This allows us to make decisions in the filtering parameters we will use 
+Before we run Skewer on our data, we need to think about what we viewed in the html files. For the most part our data seems to be very high quality. This allows us to make decisions in the filtering parameters we will use. Below is an example if running the command on a single sample.
+
 ```
 /sphinx_local/software/skewer/skewer -t 2 -l 94 -x AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG -Q 30 <your subset> -o <outfile name>
+```
+`-t` stands for number of threads used by this command
+`-l` stands for minimum length of sequence we want to keep in our analyses
+`-Q` is the minimum mean quality score of the sequence
+
+For test 2 we have 4 samples, so the above command for a single sample would be to time consuming. Instead, we will need to utilize a for loop to run all 4 samples much more easily. We can write a for loop to find files ending in _1.fastq, and remember the sample name (BASE). Then, the code will loop through all 4 samples. 
+
 ```

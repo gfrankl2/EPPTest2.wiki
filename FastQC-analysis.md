@@ -29,3 +29,9 @@ To begin running FastQC, we must first use spack to load it.
 ```
 spack load fastqc
 ```
+Now that we have loaded the package through spack, we can run the function. We will do this using the `*` function again to run FastQC on all the files.
+
+```
+fastqc *.fastq
+```
+Once this code is ran, you should see the program's progress as it completes the samples. Now that the samples are complete, you will find .zip and .html files for each .fastq file in your personal FastQC directory.

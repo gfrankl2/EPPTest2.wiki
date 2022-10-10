@@ -35,3 +35,14 @@ Now that we have loaded the package through spack, we can run the function. We w
 fastqc *.fastq
 ```
 Once this code is ran, you should see the program's progress as it completes the samples. Now that the samples are complete, you will find .zip and .html files for each .fastq file in your personal FastQC directory. We will now need to copy these files to our desktop in order to view the .html files. 
+
+We can do this by opening a new terminal and using the `cd` command to our desktop. This will be the location where the .html files are saved so that we can open and view them. 
+
+```
+cd Desktop
+```
+Now, we must use the `scp` command to secure copy the .html files from the server to our desktop. To do this we must know the path through the Sphinx server to the location of the .html files. To make this easier on ourselves, go to the location of the .html files and use the `pwd` command. This will print your current working directory and the location of the files. 
+
+```
+scp <yourusername>@sphinx.ag.utk.edu/pickett_shared/teaching/EPP622_Fall2022/analysis_test2/gfrankl2/fastqc/*html ./
+```

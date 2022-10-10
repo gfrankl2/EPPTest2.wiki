@@ -26,15 +26,12 @@ Before we run Skewer on our data, we need to think about what we viewed in the h
 For test 2 we have 4 samples, so the above command for a single sample would be to time consuming. Instead, we will need to utilize a for loop to run all 4 samples much more easily. We can write a for loop to find files ending in _1.fastq, and remember the sample name (BASE). Then, the code will loop through all 4 samples. 
 
 ```
-for f in *fastq
+for f in *.fastq
 do
-	BASE=$( basename $f | sed 's/_1.fastq//g')
-	echo $BASE
+    BASE=$( basename $f | sed 's/_1.fastq//g')
+    echo $BASE
 
-	/sphinx_local/software/skewer/skewer \
-	-t 2 -l 95 -Q 30 \
-	-x AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG \
-	$f -o $BASE 
+    /sphinx_local/software/skewer/skewer -t 2 -l 95 -x AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG -Q 30 $f -o $BASE
 done
 ```
 After the loop has ran, you should have samples in the skewer directory that end in -trimmed.log and -trimmed.fastq. We now need to ensure the trimming and filtering worked. This can be done by running fastq and using `scp` to copy them to our Desktop again. 

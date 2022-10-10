@@ -20,4 +20,4 @@ Next, we must access the raw data within the Sphinx server. We can do this throu
 ```
 ln -s ../../../raw_data/solenopsis_invicta_test2/*.fastq .
 ```
-
+If this step is done correctly, all 4 fastq files will appear in your personal fastQC directory. Confirm the code ran correctly by using the `ls` command.

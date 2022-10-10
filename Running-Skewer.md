@@ -37,3 +37,7 @@ do
 	$f -o $BASE 
 done
 ```
+After the loop has ran, you should have samples in the skewer directory that end in -trimmed.log and -trimmed.fastq. We now need to ensure the trimming and filtering worked. This can be done by running fastq and using `scp` to copy them to our Desktop again. 
+```
+fastqc *trimmed.fastq
+```

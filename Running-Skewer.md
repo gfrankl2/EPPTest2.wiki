@@ -18,9 +18,9 @@ Before we run Skewer on our data, we need to think about what we viewed in the h
 ```
 /sphinx_local/software/skewer/skewer -t 2 -l 94 -x AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG -Q 30 <your subset> -o <outfile name>
 ```
-`-t` stands for number of threads used by this command
-`-l` stands for minimum length of sequence we want to keep in our analyses
-`-Q` is the minimum mean quality score of the sequence
+* `-t` stands for number of threads used by this command
+* `-l` stands for minimum length of sequence we want to keep in our analyses
+* `-Q` is the minimum mean quality score of the sequence
 
 For test 2 we have 4 samples, so the above command for a single sample would be to time consuming. Instead, we will need to utilize a for loop to run all 4 samples much more easily. We can write a for loop to find files ending in _1.fastq, and remember the sample name (BASE). Then, the code will loop through all 4 samples. 
 

@@ -7,3 +7,17 @@ Before we begin, ensure you are in the correct directory: `/pickett_shared/teach
 mkdir bwa
 cd bwa
 ```
+There are two necessary packages we need for the BWA analysis. Before we begin let's load the BWA and samtools packages. Be sure to load the specific version of samtools needed for this this analysis. 
+
+```
+spack load bwa
+spack load samtools@1.9%gcc@8.4.1
+```
+
+Now we need to link our reference genome and the indexed reference genome. We need to put these in their own directory.
+```
+mkdir solenopsis_genome_index
+cd solenopsis_genome_index
+ln -s ../../../raw_data/solenopsis_invicta/genome/UNIL_Sinv_3.0.fasta* .
+```
+Next, we need to link our trimmed files into the `bwa` directory.

@@ -46,4 +46,4 @@ Now we once again have .html files that we can open on our personal computer. Op
 scp '<yourusername>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis_test2/<yourusername>/skewer/*html ./
 ```
 # 3. Analyzing FastQC Output
-Now that we have the .html files on our Desktop, it is important to look at the output. After inspecting the files I see they are all above Q30. 
+Now that we have the .html files on our Desktop, it is important to look at the output. After inspecting the files I see they are all above Q30. This means they look normal enough to move forward.

@@ -48,5 +48,5 @@ scp <yourusername>@sphinx.ag.utk.edu/pickett_shared/teaching/EPP622_Fall2022/ana
 ```
 Once the secure copy has been completed successfully, we can inspect the samples on our desktop.
 
-# Inspecting the FastQC files
+# 3. Inspecting the FastQC files
 Now that the .fastq files have been saved, we can go to the location we saved them, Desktop, and open the samples. We can now make predictions on the quality of the samples. Inspecting these files now will help when determining parameters later. 

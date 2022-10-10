@@ -24,3 +24,8 @@ ln -s ../../../raw_data/solenopsis_invicta_test2/*.fastq .
 If this step is done correctly, all 4 fastq files will appear in your personal fastQC directory. Confirm the code ran correctly by using the `ls` command.
 
 # 2. Running FastQC
+To begin running FastQC, we must first use spack to load it. 
+
+```
+spack load fastqc
+```

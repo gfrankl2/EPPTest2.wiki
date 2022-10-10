@@ -7,3 +7,12 @@ Next, we need to go into our test directory.
 ```
 cd <yourusername>
 ```
+Now that we are in our personal test folder, we need to make a directory for the FastQC analysis. 
+
+```
+mkdir fastqc
+```
+```
+cd fastqc
+```
+

@@ -43,5 +43,5 @@ fastqc *trimmed.fastq
 ```
 Now we once again have .html files that we can open on our personal computer. Open a new terminal and `cd` into Desktop
 ```
-scp '<yourusername>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis_test2/<yourusername>/2_skewer/*html' ./
+scp '<yourusername>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis_test2/<yourusername>/skewer/*html' ./
 ```

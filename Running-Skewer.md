@@ -8,3 +8,6 @@ cd skewer
 ```
 Now we must soft link the fastq files into our new skewer directory.
 ```
+```
+ln -s ../../../raw_data/solenopsis_invicta_test2/*.fastq .
+```

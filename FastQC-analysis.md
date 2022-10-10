@@ -34,4 +34,4 @@ Now that we have loaded the package through spack, we can run the function. We w
 ```
 fastqc *.fastq
 ```
-Once this code is ran, you should see the program's progress as it completes the samples. Now that the samples are complete, you will find .zip and .html files for each .fastq file in your personal FastQC directory.
+Once this code is ran, you should see the program's progress as it completes the samples. Now that the samples are complete, you will find .zip and .html files for each .fastq file in your personal FastQC directory. We will now need to copy these files to our desktop in order to view the .html files. 

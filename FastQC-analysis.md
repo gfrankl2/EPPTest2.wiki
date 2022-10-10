@@ -15,4 +15,4 @@ mkdir fastqc
 ```
 cd fastqc
 ```
-Next, we must access the raw data within the Sphinx server. We can do this through the use of a soft link. The raw data we need is located in `/pickett_shared/teaching/EPP622_Fall2022/raw_data/solenopsis_invicta_test2`
+Next, we must access the raw data within the Sphinx server. We can do this through the use of a soft link. The raw data we need is located in `/pickett_shared/teaching/EPP622_Fall2022/raw_data/solenopsis_invicta_test2` Now that we are in the correct directory, we can move the fastq files to the fastqc directory we made. This can be done using `*.fastq`. Utilizing the `*` function will allow us to move all 4 fastq into our directory. 
